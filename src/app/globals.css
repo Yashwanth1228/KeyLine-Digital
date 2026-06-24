@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  
+  --primary-navy: #051C3F;       /* Deep Navy Blue from Logo */
+  --primary-navy-light: #0A2E66; /* Lighter Navy for hovers */
+  --accent-gold: #F1B51C;        /* Gold/Yellow from Logo pencil */
+  --accent-gold-dark: #D89F10;   /* Darker Gold for hovers */
+  --tech-blue: #0062FF;          /* Tech Vertical Electric Blue */
+  --compliance-blue: #0088CC;    /* Trustworthy Blue for Compliance */
+  --neutral-gray: #F8FAFC;       /* Off-white */
+  --border-color: #E2E8F0;       /* Soft border */
+  
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-outfit), sans-serif;
+}
+
+@theme inline {
+  --color-primary-navy: var(--primary-navy);
+  --color-primary-navy-light: var(--primary-navy-light);
+  --color-accent-gold: var(--accent-gold);
+  --color-accent-gold-dark: var(--accent-gold-dark);
+  --color-tech-blue: var(--tech-blue);
+  --color-compliance-blue: var(--compliance-blue);
+  --color-neutral-gray: var(--neutral-gray);
+  
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism Classes */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-card-dark {
+  background: rgba(5, 28, 63, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Gradients */
+.bg-gradient-navy {
+  background: linear-gradient(135deg, #051C3F 0%, #001027 100%);
+}
+
+.bg-gradient-tech {
+  background: linear-gradient(135deg, #0052D4 0%, #4364F7 50%, #6FB1FC 100%);
+}
+
+.bg-gradient-gold {
+  background: linear-gradient(135deg, #F1B51C 0%, #D89F10 100%);
+}
+
+/* Decorative background shapes */
+.glow-spot {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 98, 255, 0.15) 0%, rgba(0, 98, 255, 0) 70%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.glow-spot-gold {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(241, 181, 28, 0.1) 0%, rgba(241, 181, 28, 0) 70%);
+  filter: blur(50px);
+  pointer-events: none;
+}
