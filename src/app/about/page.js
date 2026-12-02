@@ -19,7 +19,7 @@ export default function About() {
     {
       icon: <Compass className="h-6 w-6 text-accent-gold" />,
       title: "Lead",
-      description: "We help our clients lead their respective niches by operating with clear trademarks, perfect licensing, and superior digital infrastructure."
+      description: "We help our client lead their respective niches by operating with clear trademarks, perfect licensing, and superior digital infrastructure."
     }
   ];
 
