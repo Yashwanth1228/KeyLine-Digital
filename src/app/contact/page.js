@@ -269,7 +269,7 @@ export default function Contact() {
                       onChange={handleChange}
                       className="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs text-slate-800 focus:outline-none focus:border-primary-navy focus:ring-1 focus:ring-primary-navy appearance-none"
                     >
-                      <option value="">-- Choose a Service --</option>
+                      <option value="">-- Choose a Service  --</option>
                       {services.map((service, index) => (
                         <option key={index} value={service}>
                           {service}
