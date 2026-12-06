@@ -143,7 +143,7 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="text-center max-w-3xl mx-auto mb-16"
           >
-            <span className="text-xs font-bold uppercase tracking-wider text-primary-navy">Our Core Values</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-primary-navy">Our Core Value</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-primary-navy font-heading mt-2">
               Inspire. Learn. Lead.
             </h2>
