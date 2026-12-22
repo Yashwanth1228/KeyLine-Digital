@@ -9,7 +9,7 @@ export default function About() {
     {
       icon: <Lightbulb className="h-6 w-6 text-accent-gold" />,
       title: "Inspire",
-      description: "We inspire business founders by demonstrating that legal and technical constraints can be overcome efficiently with expert partners."
+      description: "We inspire business founders by demonstrating that legal and technical constraint can be overcome efficiently with expert partners."
     },
     {
       icon: <BookOpen className="h-6 w-6 text-accent-gold" />,
