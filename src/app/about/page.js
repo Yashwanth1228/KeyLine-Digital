@@ -148,7 +148,7 @@ export default function About() {
               Inspire. Learn. Lead.
             </h2>
             <p className="text-slate-500 text-xs sm:text-sm mt-2">
-              Emblazoned on our logo, these three tenets represent our standard of operations and commitment to excellence.
+              Emblazoned on our logo, these three tenet represent our standard of operations and commitment to excellence.
             </p>
           </motion.div>
 
