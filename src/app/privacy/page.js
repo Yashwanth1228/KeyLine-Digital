@@ -73,7 +73,7 @@ export default function PrivacyPolicy() {
           </p>
 
           <h2 className="text-base sm:text-lg font-bold text-primary-navy font-heading border-b pb-2 pt-4">
-            5. Email Notifications & Security
+            5. Email Notifications & Security.
           </h2>
           <p>
             When you submit a contact form, we route immediate notifications to <code>keylinedigitalconultant@gmail.com</code> using secure Nodemailer protocols. Although we implement industry-standard security measures, no electronic transmission over the internet can be guaranteed as 100% secure.
